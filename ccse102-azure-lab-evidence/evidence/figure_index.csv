@@ -1,0 +1,31 @@
+Figure,Lab,File in repository,Original file name,Description
+Figure 1.1,Lab 01,Fig-1.1_init-already-initialised-and-group-create.png,Screenshot_2026-12-02_073332.png,init already initialised and group create
+Figure 1.2,Lab 01,Fig-1.2_group-list-tags.png,group_list_created.png,group list tags
+Figure 1.3,Lab 01,Fig-1.3_access-assign-analyst-reader.png,assigned.png,access assign analyst reader
+Figure 1.4,Lab 01,Fig-1.4_analyst-vm-create-rbac-denied.png,not_permitted.png,analyst vm create rbac denied
+Figure 1.5,Lab 01,Fig-1.5_group-lock.png,group_lock.png,group lock
+Figure 1.6,Lab 01,Fig-1.6_policy-scan-0-findings.png,policy.png,policy scan 0 findings
+Figure 1.7,Lab 01,Fig-1.7_group-unlock.png,group_unlock.png,group unlock
+Figure 1.8,Lab 01,Fig-1.8_audit-log-part1.png,logs.png,audit log part1
+Figure 1.9,Lab 01,Fig-1.9_audit-log-part2-denied-lock-unlock.png,logs1.png,audit log part2 denied lock unlock
+Figure 2.1,Lab 02,Fig-2.1_vm-create-stopped.png,vmcreated.png,vm create stopped
+Figure 2.2,Lab 02,Fig-2.2_vm-start-and-list-running.png,Screenshot_2026-12-02_103317.png,vm start and list running
+Figure 2.3,Lab 02,Fig-2.3_nsg-create-default-deny.png,rules.png,nsg create default deny
+Figure 2.4,Lab 02,Fig-2.4_nsg-rule100-test-allow.png,ip.png,nsg rule100 test allow
+Figure 2.5,Lab 02,Fig-2.5_nsg-test-deny-then-rule200-added.png,ruless.png,nsg test deny then rule200 added
+Figure 2.6,Lab 02,Fig-2.6_policy-ssh-exposure-finding.png,policy_1.png,policy ssh exposure finding
+Figure 2.7,Lab 02,Fig-2.7_nsg-test-allowed-by-wildcard-rule.png,rule2.png,nsg test allowed by wildcard rule
+Figure 2.8,Lab 02,Fig-2.8_rule200-removed-policy-clean-test-deny.png,last_steps.png,rule200 removed policy clean test deny
+Figure 2.9,Lab 02,Fig-2.9_health-service-and-curl-200.png,health_check.png,health service and curl 200
+Figure 2.10,Lab 02,Fig-2.10_metrics-ss-ps-listen-127.0.0.1.png,healthcheck2.png,metrics ss ps listen 127.0.0.1
+Figure 3.1,Lab 03,Fig-3.1_storage-insecure-policy-2-findings.png,created.png,storage insecure policy 2 findings
+Figure 3.2,Lab 03,Fig-3.2_storage-hardened-policy-0-blob-upload.png,adding_bolb.png,storage hardened policy 0 blob upload
+Figure 3.3,Lab 03,Fig-3.3_sha256sum-verify-blob-list.png,data_creted_and_sha.png,sha256sum verify blob list
+Figure 3.4,Lab 03,Fig-3.4_backup-create-hash-vm-stop.png,stoping.png,backup create hash vm stop
+Figure 3.5,Lab 03,Fig-3.5_restore-refused-then-confirmed-vm-running.png,confirmation.png,restore refused then confirmed vm running
+Figure 4.1,Lab 04,Fig-4.1_monitor-rule-and-samples.png,1.png,monitor rule and samples
+Figure 4.2,Lab 04,Fig-4.2_alerts-and-audit-log.png,alerts_and_limits.png,alerts and audit log
+Figure 4.3,Lab 04,Fig-4.3_final-policy-group-list-nsg-list.png,4.png,final policy group list nsg list
+Figure 4.4,Lab 04,Fig-4.4_report-json-and-sha256.png,evidence.png,report json and sha256
+Figure 4.5,Lab 04,Fig-4.5_probe-workspace-setup.png,probe.png,probe workspace setup
+Figure 4.6,Lab 04,Fig-4.6_probe-actor-student-admin-vm-start.png,lastdid_risk.png,probe actor student admin vm start
